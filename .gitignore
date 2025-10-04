@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.spec
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# PyInstaller
+*.manifest
+*.exe
+
+# Virtual environments
+venv/
+.env/
+
+# VSCode / PyCharm
+.vscode/
+.idea/
